@@ -1,0 +1,22 @@
+{
+  "titles": [
+    "Why the desk tap ends up in your podcast",
+    "Get the thump out of your podcast"
+  ],
+  "description": "Compare two microphone positions at the same gain.",
+  "seconds": 91,
+  "chapters": [
+    {
+      "at": 0,
+      "label": "The desk tap"
+    },
+    {
+      "at": 19,
+      "label": "Move the stand"
+    },
+    {
+      "at": 64,
+      "label": "Compare the takes"
+    }
+  ]
+}

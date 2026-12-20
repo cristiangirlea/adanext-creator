@@ -1,0 +1,26 @@
+{
+  "previous": {
+    "views": 800,
+    "minutes": 1200,
+    "subscribers": 7
+  },
+  "current": {
+    "views": 960,
+    "minutes": 1584,
+    "subscribers": 10
+  },
+  "topics": [
+    "Desk noise",
+    "Room echo"
+  ],
+  "slots": [
+    {
+      "time": "2027-01-05T13:00+02:00",
+      "audience": 90
+    },
+    {
+      "time": "2027-01-07T17:00+02:00",
+      "audience": 120
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.mp4
+*.srt
+*.ass
+*.jpg
+creator-*/
+*.token
+credentials*.json
+token*.json

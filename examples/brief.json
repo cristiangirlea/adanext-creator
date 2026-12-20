@@ -1,0 +1,14 @@
+{
+  "viewer": "A beginner recording a podcast",
+  "goal": "Remove desk noise from a voice recording",
+  "steps": [
+    "Play the desk tap at normal volume",
+    "Move the microphone off the desk",
+    "Replay both takes at the same gain"
+  ],
+  "seconds": 90,
+  "samples": [
+    "Listen closely. Hear that thump?",
+    "Listen closely. Now compare."
+  ]
+}
