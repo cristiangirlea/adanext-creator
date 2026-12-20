@@ -1,0 +1,24 @@
+{
+  "videos": [
+    {
+      "channel": "Home recording",
+      "title": "Desk noise",
+      "views": 900
+    },
+    {
+      "channel": "Home recording",
+      "title": "Room echo",
+      "views": 1200
+    },
+    {
+      "channel": "Home recording",
+      "title": "Mic distance",
+      "views": 2700
+    },
+    {
+      "channel": "Home recording",
+      "title": "Plosives",
+      "views": 1100
+    }
+  ]
+}

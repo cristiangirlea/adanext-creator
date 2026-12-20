@@ -1,0 +1,30 @@
+{
+  "points": [
+    {
+      "at": 0,
+      "percent": 100
+    },
+    {
+      "at": 15,
+      "percent": 96
+    },
+    {
+      "at": 29,
+      "percent": 74
+    },
+    {
+      "at": 64,
+      "percent": 70
+    }
+  ],
+  "sections": [
+    {
+      "at": 0,
+      "label": "First take"
+    },
+    {
+      "at": 19,
+      "label": "Moving the stand"
+    }
+  ]
+}
